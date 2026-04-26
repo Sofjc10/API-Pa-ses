@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Países</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-content">
+            <h1>Países</h1>
+            <div class="search-box">
+                <input type="text" id="filterInput" placeholder="Ej: País Colombia...">
+                <button id="searchBtn" class="btn-view">Buscar</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="resultsGrid" class="results-grid"></div>
+    </main>
+
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="widgetContainer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

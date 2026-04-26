@@ -1,0 +1,138 @@
+:root {
+    --bg-dark: #0f172a;
+    --bg-card: #1e293b;
+    --accent: #3d195b;
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --transition: 0.3s ease;
+}
+
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+}
+
+.main-header {
+    background-color: var(--bg-card);
+    padding: 2rem 1rem;
+    border-bottom: 4px solid var(--accent);
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 1.5rem auto 0;
+    max-width: 600px;
+}
+
+.search-box input {
+    flex-grow: 1;
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px;
+    border: 1px solid var(--border);
+    background: var(--bg-dark);
+    color: white;
+    outline: none;
+}
+
+.container { 
+    max-width: 1200px; 
+    margin: 2rem auto; 
+    padding: 0 1rem; 
+}
+
+#resultsGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center; 
+    padding: 20px;
+}
+
+.match-card {
+    background: var(--bg-card);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    transition: transform var(--transition);
+}
+
+.match-card:hover { 
+    transform: translateY(-8px); 
+    border-color: var(--accent); 
+}
+
+.card-thumb { 
+    width: 100%; 
+    height: 180px; 
+    object-fit: cover; 
+    cursor: pointer; 
+}
+
+.card-body { 
+    padding: 1.5rem; 
+    text-align: center; 
+}
+
+.league-tag { 
+    font-size: 0.7rem; 
+    color: var(--text-muted); 
+    text-transform: uppercase; 
+}
+
+.match-title { 
+    margin: 0.8rem 0; 
+    font-size: 1rem; 
+}
+
+.btn-view {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    width: 95%;
+    max-width: 850px;
+    margin: 5% auto;
+    background: var(--bg-card);
+    padding: 2.5rem 1.5rem 1.5rem;
+    border-radius: 20px;
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 35px;
+    cursor: pointer;
+    color: white;
+    line-height: 1;
+}
